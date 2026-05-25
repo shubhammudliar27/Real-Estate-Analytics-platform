@@ -1,0 +1,9 @@
+agency_id,agency_name,emirate,city,rera_license_no,total_agents,specialization,founded_year,avg_rating,website
+AGY-001,Emirates Elite Properties,Dubai,Dubai,RERA-24592,9,Property Management,2015,4.0,www.emirates-elite-properties.ae
+AGY-002,Desert Rose Realty,Dubai,Dubai,RERA-28289,14,Residential Rentals,2014,4.6,www.desert-rose-realty.ae
+AGY-003,Gulf Horizon Real Estate,Dubai,Dubai,RERA-21395,35,Luxury Properties,2004,3.6,www.gulf-horizon-real-estate.ae
+AGY-004,Al Burj Property Group,Dubai,Dubai,RERA-40495,40,Residential Rentals,2013,3.6,www.al-burj-property-group.ae
+AGY-005,Skyline Estates UAE,Dubai,Dubai,RERA-95181,34,Residential Rentals,2007,4.2,www.skyline-estates-uae.ae
+AGY-006,Arabian Oasis Realty,Abu Dhabi,Abu Dhabi,RERA-10851,18,Commercial,2015,4.2,www.arabian-oasis-realty.ae
+AGY-007,Falcon Properties Dubai,Abu Dhabi,Abu Dhabi,RERA-30379,21,Commercial,2016,4.1,www.falcon-properties-dubai.ae
+AGY-008,Pearl Gate Real Estate,Abu Dhabi,Abu Dhabi,RERA-59797,14,Residential Sales,2009,4.8,www.pearl-gate-real-estate.ae

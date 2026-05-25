@@ -1,0 +1,53 @@
+{
+  "_comment": "UAE Real Estate — Lakeflow Pipeline Configuration Reference",
+  "_usage": "In Databricks → Pipelines → Create pipeline → switch to JSON view and paste this (after filling in YOUR values)",
+
+  "name": "uae-realestate-pipeline",
+  "edition": "ADVANCED",
+  "target": "01_bronze",
+  "catalog": "ws_realestate",
+
+  "libraries": [
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_ingest_eventhub" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/silver/fact_transactions" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/silver/fact_viewings" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/silver/fact_reviews" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/gold/d_market_summary" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/gold/d_agent_leaderboard" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/gold/d_client_360" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/gold/d_area_insights" } },
+    { "notebook": { "path": "/Workspace/uae-realestate/01_pipelines/pipeline_bronze_to_gold/gold/d_review_insights" } }
+  ],
+
+  "configuration": {
+    "_FILL_IN_comment": "Replace all YOUR_* values below with real values from Azure Portal",
+
+    "eventhub.namespace"   : "uae-realestate-eh.servicebus.windows.net",
+    "eventhub.name"        : "realestate-inquiries",
+    "eventhub.sasl.config" : "org.apache.kafka.common.security.plain.PlainLoginModule required username=\"$ConnectionString\" password=\"Endpoint=sb://uae-realestate-eh.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=YOUR_SHARED_ACCESS_KEY_HERE;\";",
+
+    "sql.jdbc.url"    : "jdbc:sqlserver://YOUR_SERVER.database.windows.net:1433;database=realestate_db;encrypt=true;trustServerCertificate=false;",
+    "sql.username"    : "YOUR_SQL_ADMIN_USERNAME",
+    "sql.password"    : "YOUR_SQL_ADMIN_PASSWORD",
+
+    "pipelines.tableName.prefix"     : "",
+    "spark.databricks.delta.schema.autoMerge.enabled" : "true"
+  },
+
+  "clusters": [
+    {
+      "label"        : "default",
+      "num_workers"  : 1,
+      "spark_version": "15.4.x-scala2.12",
+      "node_type_id" : "Standard_DS3_v2",
+      "_comment"     : "Single-node is fine for dev; scale up for production"
+    }
+  ],
+
+  "development": true,
+  "photon": false,
+  "channel": "CURRENT",
+
+  "continuous": false,
+  "_continuous_comment": "Set to true for real-time streaming mode; false = Triggered (run on demand / schedule)"
+}

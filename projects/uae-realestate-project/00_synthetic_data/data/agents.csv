@@ -1,0 +1,68 @@
+agent_id,agency_id,full_name,email,phone,rera_permit_no,nationality,languages,specialization,years_experience,join_date
+AGT-0001,AGY-001,Donald Walker,rhodespatricia@example.org,+971-58-3094235,BRN-496922,Emirati,English|German,Residential Sales,18,2020-10-02
+AGT-0002,AGY-001,Brandon Hall,hoffmanjennifer@example.net,+971-51-1768805,BRN-793384,Saudi,English|Chinese|Urdu|Tagalog,Residential Rentals,10,2020-04-24
+AGT-0003,AGY-001,Kevin Pacheco,blakeerik@example.com,+971-56-5663623,BRN-575435,British,English|Arabic,Property Management,12,2019-11-26
+AGT-0004,AGY-001,Tyler Rogers,jamesmichael@example.com,+971-54-2197935,BRN-738720,American,English|Chinese|Urdu,Property Management,6,2018-01-23
+AGT-0005,AGY-001,Monica Herrera,smiller@example.net,+971-56-5528972,BRN-771088,Sri Lankan,English|Urdu|Hindi|Tagalog,Property Management,18,2020-06-06
+AGT-0006,AGY-001,Laura Bush,stanleykendra@example.org,+971-50-6292423,BRN-520651,Filipino,Chinese|English|Arabic,Commercial,3,2020-07-25
+AGT-0007,AGY-001,Jamie Chavez,francisco53@example.net,+971-57-7637601,BRN-774079,Egyptian,English|Chinese|Urdu|Tagalog,Off-Plan,5,2022-09-11
+AGT-0008,AGY-001,Maria Lynch,amandasanchez@example.com,+971-58-5408072,BRN-883300,Emirati,English|Urdu,Luxury Properties,14,2017-05-27
+AGT-0009,AGY-001,Margaret Hawkins DDS,perezantonio@example.com,+971-58-9279821,BRN-195325,German,English|Urdu|Hindi,Residential Sales,4,2018-05-31
+AGT-0010,AGY-001,Thomas Bradley,jason76@example.net,+971-51-7455324,BRN-500156,Chinese,English|Hindi|French|Russian,Luxury Properties,15,2018-08-11
+AGT-0011,AGY-002,David Hoffman,julie69@example.com,+971-58-5476583,BRN-905934,Emirati,English|Arabic|Chinese,Property Management,11,2018-08-03
+AGT-0012,AGY-002,Brenda Snyder PhD,hernandezernest@example.net,+971-57-1054447,BRN-857168,Russian,English|French|Hindi,Property Management,9,2017-08-14
+AGT-0013,AGY-002,James Ferrell,tasha01@example.net,+971-51-6007072,BRN-982554,Bangladeshi,English|Tagalog,Property Management,17,2018-03-22
+AGT-0014,AGY-002,Patricia Peterson,ryan70@example.net,+971-52-9897858,BRN-100599,Egyptian,English|Chinese,Luxury Properties,11,2022-11-05
+AGT-0015,AGY-002,Jonathan White,harrellkenneth@example.net,+971-55-6159230,BRN-351083,Australian,English|Arabic,Residential Sales,8,2022-10-03
+AGT-0016,AGY-002,James Martin,georgetracy@example.org,+971-51-9937326,BRN-903035,British,English|German,Residential Rentals,5,2019-01-28
+AGT-0017,AGY-002,Sandra Parker,allenashley@example.org,+971-56-4553384,BRN-665492,Australian,English|Hindi|Russian|German,Property Management,7,2023-04-16
+AGT-0018,AGY-002,Mr. Philip Cannon,donnaarroyo@example.org,+971-58-8574680,BRN-226882,Saudi,English|Chinese|German,Residential Rentals,8,2014-11-09
+AGT-0019,AGY-002,Jenny Lewis,jenniferross@example.net,+971-53-1120642,BRN-174441,British,English|Urdu,Property Management,2,2016-08-25
+AGT-0020,AGY-002,Joseph Martinez,calebsmith@example.net,+971-55-2188789,BRN-639131,Filipino,English,Residential Rentals,9,2020-06-30
+AGT-0021,AGY-003,Benjamin Welch,carlosjohnson@example.com,+971-57-7829332,BRN-299659,Egyptian,English|Hindi|German|Arabic,Residential Sales,4,2008-08-07
+AGT-0022,AGY-003,Michael Lewis,jenniferkhan@example.net,+971-57-1908841,BRN-806073,French,English|French|Tagalog,Property Management,4,2005-06-01
+AGT-0023,AGY-003,Rhonda Lee,hopkinsmichael@example.com,+971-53-4214348,BRN-299448,Pakistani,English|Chinese|Arabic,Luxury Properties,15,2013-06-14
+AGT-0024,AGY-003,Megan Joyce,brownjessica@example.org,+971-57-5191056,BRN-179046,Chinese,English|Hindi|Russian,Off-Plan,18,2013-05-04
+AGT-0025,AGY-003,Jerry Henderson,steven17@example.net,+971-50-2564689,BRN-890170,Russian,English|Tagalog,Residential Rentals,6,2008-12-21
+AGT-0026,AGY-003,Kimberly Smith,housemelinda@example.org,+971-56-1983738,BRN-272634,French,English|German|Urdu,Off-Plan,1,2005-12-16
+AGT-0027,AGY-003,Dr. Steven Martin,gallowayjoseph@example.com,+971-56-9164991,BRN-262316,German,English|German|Russian,Residential Rentals,10,2012-02-16
+AGT-0028,AGY-003,Monica Logan,smoore@example.org,+971-50-6261415,BRN-159942,Egyptian,English|Tagalog,Residential Sales,16,2009-09-14
+AGT-0029,AGY-003,Kimberly Adkins,williamsthomas@example.net,+971-51-4117625,BRN-171849,Bangladeshi,Hindi|English|Russian,Luxury Properties,3,2023-05-16
+AGT-0030,AGY-004,Angela Lopez,leonardjoe@example.org,+971-50-2375453,BRN-539589,German,English|Urdu,Property Management,17,2014-09-25
+AGT-0031,AGY-004,Lauren Williams,barnesbrandy@example.net,+971-53-5456272,BRN-515011,Lebanese,English|Urdu|Chinese,Residential Rentals,10,2023-05-10
+AGT-0032,AGY-004,Michael Edwards,randy47@example.com,+971-57-2677407,BRN-176819,Canadian,Arabic|English,Luxury Properties,7,2016-06-24
+AGT-0033,AGY-004,Alexandra Howell,jonesjason@example.com,+971-51-5098412,BRN-487477,Bangladeshi,English|Hindi|Chinese,Commercial,6,2023-03-20
+AGT-0034,AGY-004,Benjamin Sanchez,eric84@example.net,+971-58-6022741,BRN-795613,Canadian,Russian|English|Chinese,Residential Sales,5,2014-06-16
+AGT-0035,AGY-004,Kendra Contreras,sarah12@example.com,+971-58-3607983,BRN-385577,Emirati,English|Arabic,Commercial,7,2023-10-27
+AGT-0036,AGY-004,Juan Nelson,jenniferharris@example.net,+971-58-9196204,BRN-363319,Lebanese,English|Russian,Residential Sales,3,2014-04-09
+AGT-0037,AGY-005,Danielle Odonnell,davisrodney@example.com,+971-55-3194789,BRN-768061,Emirati,English,Commercial,6,2021-06-30
+AGT-0038,AGY-005,Carlos Whitney,joycearnold@example.com,+971-51-3500715,BRN-672092,Canadian,French|English|German,Residential Sales,12,2007-10-01
+AGT-0039,AGY-005,Tony Vazquez,amydavenport@example.net,+971-52-1701771,BRN-423232,Sri Lankan,English|French,Commercial,2,2016-07-14
+AGT-0040,AGY-005,Andrew Diaz,nolanjason@example.org,+971-51-6933742,BRN-918011,Jordanian,English|Urdu,Luxury Properties,14,2016-05-23
+AGT-0041,AGY-005,Justin Baxter,sarayoung@example.org,+971-52-7917152,BRN-125990,Chinese,English|Hindi,Residential Rentals,11,2018-05-03
+AGT-0042,AGY-005,Sierra Johnson,kimberly63@example.com,+971-51-7417985,BRN-140605,French,English|Urdu|Russian|Arabic,Off-Plan,8,2023-08-05
+AGT-0043,AGY-005,Janet Williams,dwalker@example.com,+971-53-4740036,BRN-124813,Egyptian,English|Chinese|Russian,Property Management,7,2009-09-15
+AGT-0044,AGY-005,Crystal Johnson,raymondramirez@example.org,+971-54-6891254,BRN-772642,German,English|Russian|Arabic,Luxury Properties,13,2012-03-09
+AGT-0045,AGY-005,Martin Ross,sheila14@example.org,+971-54-3995870,BRN-708792,Sri Lankan,English|Arabic,Commercial,2,2023-06-08
+AGT-0046,AGY-006,Mrs. Linda Reed,samuel81@example.com,+971-58-2940214,BRN-503906,French,English|Chinese|French,Luxury Properties,7,2020-03-22
+AGT-0047,AGY-006,Andrew Graham,michaeljones@example.net,+971-50-9722815,BRN-945687,Emirati,English|French,Luxury Properties,7,2023-02-03
+AGT-0048,AGY-006,Mary Martinez,william65@example.com,+971-55-3090865,BRN-854717,Jordanian,English|Arabic|Chinese,Commercial,17,2023-04-14
+AGT-0049,AGY-006,Cheryl Ortega,lbyrd@example.net,+971-54-3135534,BRN-301158,Saudi,English|French|Chinese|Urdu,Off-Plan,13,2021-04-10
+AGT-0050,AGY-006,Roy Torres,russellcarpenter@example.net,+971-50-6098175,BRN-400850,American,English|Russian|French|Tagalog,Residential Rentals,14,2020-02-14
+AGT-0051,AGY-006,Michael Dixon,donnacampbell@example.net,+971-53-9576076,BRN-596171,Lebanese,English|German|Tagalog,Property Management,6,2017-11-24
+AGT-0052,AGY-007,Robert Potter,jeffrey32@example.org,+971-53-6207974,BRN-335552,Saudi,English|Chinese|Arabic|French,Residential Rentals,5,2021-01-22
+AGT-0053,AGY-007,Miss Patricia Gibson,jennifercruz@example.com,+971-57-2221854,BRN-577538,Indian,English|Urdu,Off-Plan,7,2016-05-14
+AGT-0054,AGY-007,Abigail Potter,osbornejeffery@example.net,+971-52-1093026,BRN-887443,German,English|French|Urdu,Residential Sales,14,2017-12-13
+AGT-0055,AGY-007,David Charles,danderson@example.net,+971-57-1842524,BRN-684482,Filipino,English|Tagalog,Residential Rentals,4,2020-02-21
+AGT-0056,AGY-007,Emily Fischer,usalazar@example.net,+971-58-6323376,BRN-891937,Canadian,English|German,Off-Plan,17,2020-03-31
+AGT-0057,AGY-007,Jill Moore,wcole@example.org,+971-57-8550917,BRN-371782,French,English|German|Hindi|Chinese,Residential Rentals,9,2019-05-31
+AGT-0058,AGY-008,Richard Washington,joshuajones@example.com,+971-51-5793722,BRN-345884,Australian,English|Urdu|Russian|Tagalog,Commercial,11,2021-08-05
+AGT-0059,AGY-008,Steven Miller,jessebenson@example.net,+971-53-7426265,BRN-827659,Lebanese,English|Arabic|Hindi|Tagalog,Residential Rentals,7,2012-07-08
+AGT-0060,AGY-008,Gary Owens,clarkrobert@example.net,+971-58-8816912,BRN-535970,British,English|French|Chinese,Residential Sales,7,2012-03-17
+AGT-0061,AGY-008,Spencer Johnston,wsmith@example.com,+971-57-1098919,BRN-468845,French,English|French,Commercial,13,2023-03-10
+AGT-0062,AGY-008,Tiffany Barnes,tracynelson@example.com,+971-53-5579094,BRN-557007,French,English|Tagalog|Urdu|German,Off-Plan,1,2020-04-19
+AGT-0063,AGY-008,Michael Powell,marycalhoun@example.net,+971-57-3141239,BRN-752483,German,English|French|Hindi,Luxury Properties,1,2009-06-08
+AGT-0064,AGY-008,Leslie Alvarado,dayderek@example.com,+971-56-3276659,BRN-584125,German,English|Arabic|Chinese,Residential Rentals,2,2017-01-04
+AGT-0065,AGY-008,Garrett Gibson,kathleen64@example.com,+971-57-6483562,BRN-453894,Emirati,English|Chinese|Urdu,Off-Plan,9,2011-09-23
+AGT-0066,AGY-008,Alec Ryan,jeffrey10@example.org,+971-50-1873851,BRN-466960,French,English|Arabic|German,Residential Rentals,3,2012-10-13
+AGT-0067,AGY-008,Alex Hernandez,thomaswilson@example.org,+971-53-1341919,BRN-751517,Pakistani,English|Urdu,Residential Rentals,8,2023-03-30
